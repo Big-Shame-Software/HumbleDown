@@ -1,0 +1,617 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0309A04C1091AAAEF46A1E1A /* ParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EF98FDC768658524A6B907C /* ParserTests.swift */; };
+		073FC2EF580B9D07FE2ECBC4 /* HumbleDownApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50C74070E7AC5060073E9E14 /* HumbleDownApp.swift */; };
+		0F29CD527060A6F936756B64 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4409409E8ED2D609144A0151 /* SettingsView.swift */; };
+		1A9E9CE57D7E0E0D1E34F6FE /* HumbleBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C0AF9F34846A7F85E32E50 /* HumbleBrowserView.swift */; };
+		2761CC029F5C8A1CAC778248 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82240FE1F5C370537305E319 /* ContentView.swift */; };
+		3644A4E30D2D22B650F67256 /* HumbleCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 37953027586DB9C147D753D5 /* HumbleCore.framework */; };
+		3D39EB5D42BE1E36E7A9A8E1 /* HumbleCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 37953027586DB9C147D753D5 /* HumbleCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		57D561B55B1BA38B6BC1B454 /* HumbleCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 37953027586DB9C147D753D5 /* HumbleCore.framework */; };
+		72DDF5ED8AD7122CD7257508 /* SelectionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE01A3A3BE1D06464A29BBA /* SelectionEngine.swift */; };
+		9DA89383B4B7C076226AFCFB /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FF989C3ADC03540412E3347 /* Models.swift */; };
+		A3990E75945387693E230432 /* HTMLParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA8F2F93B09E22CE6B3495F /* HTMLParser.swift */; };
+		CC788AB031A971B91DC5EB46 /* HumbleCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 37953027586DB9C147D753D5 /* HumbleCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		E114B8F062C382122072AC2A /* HumbleSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB89E2247C36608A1F2EFC5A /* HumbleSession.swift */; };
+		FCD20F99B45BC5FE0A036705 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AF91B57A8C045010089B941 /* AppModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E0E5DF5D3C7EC80309555AF6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F634FC80258BCBBC267A368A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F6A1B7A7B7A68CB48E5AB9CD;
+			remoteInfo = HumbleCore;
+		};
+		F67F45887C1B81E1CCD2EC45 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F634FC80258BCBBC267A368A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F6A1B7A7B7A68CB48E5AB9CD;
+			remoteInfo = HumbleCore;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7A97BFD445A8C0EC7797ECDA /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				CC788AB031A971B91DC5EB46 /* HumbleCore.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E66C1C7C70A280218193B7CD /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				3D39EB5D42BE1E36E7A9A8E1 /* HumbleCore.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0AF91B57A8C045010089B941 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		37953027586DB9C147D753D5 /* HumbleCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = HumbleCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3AE01A3A3BE1D06464A29BBA /* SelectionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionEngine.swift; sourceTree = "<group>"; };
+		4409409E8ED2D609144A0151 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		50582C75076BCD63D2B241F2 /* HumbleDown.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HumbleDown.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		50C74070E7AC5060073E9E14 /* HumbleDownApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumbleDownApp.swift; sourceTree = "<group>"; };
+		5E061348853BCB6D28A85538 /* HumbleCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HumbleCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5FF989C3ADC03540412E3347 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		7EF98FDC768658524A6B907C /* ParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParserTests.swift; sourceTree = "<group>"; };
+		82240FE1F5C370537305E319 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D8C0AF9F34846A7F85E32E50 /* HumbleBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumbleBrowserView.swift; sourceTree = "<group>"; };
+		DB89E2247C36608A1F2EFC5A /* HumbleSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumbleSession.swift; sourceTree = "<group>"; };
+		EAA8F2F93B09E22CE6B3495F /* HTMLParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTMLParser.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		275E43F4C6CCB27128A96B4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57D561B55B1BA38B6BC1B454 /* HumbleCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CE50B8BF1B1DC4EF84A9F979 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3644A4E30D2D22B650F67256 /* HumbleCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		15E56F26051F91203D07C53B /* HumbleCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				7EF98FDC768658524A6B907C /* ParserTests.swift */,
+			);
+			path = HumbleCoreTests;
+			sourceTree = "<group>";
+		};
+		531904FE7830D87B97CF2978 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				CF5E841BF2917C3FE0287AE6 /* HumbleApp */,
+				731415093A60B069A7CE20A3 /* HumbleCore */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		731415093A60B069A7CE20A3 /* HumbleCore */ = {
+			isa = PBXGroup;
+			children = (
+				EAA8F2F93B09E22CE6B3495F /* HTMLParser.swift */,
+				5FF989C3ADC03540412E3347 /* Models.swift */,
+				3AE01A3A3BE1D06464A29BBA /* SelectionEngine.swift */,
+			);
+			path = HumbleCore;
+			sourceTree = "<group>";
+		};
+		9E66E7E6DF43DCA253AFB95C /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				15E56F26051F91203D07C53B /* HumbleCoreTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		CF5E841BF2917C3FE0287AE6 /* HumbleApp */ = {
+			isa = PBXGroup;
+			children = (
+				0AF91B57A8C045010089B941 /* AppModel.swift */,
+				82240FE1F5C370537305E319 /* ContentView.swift */,
+				D8C0AF9F34846A7F85E32E50 /* HumbleBrowserView.swift */,
+				50C74070E7AC5060073E9E14 /* HumbleDownApp.swift */,
+				DB89E2247C36608A1F2EFC5A /* HumbleSession.swift */,
+				4409409E8ED2D609144A0151 /* SettingsView.swift */,
+			);
+			path = HumbleApp;
+			sourceTree = "<group>";
+		};
+		EBEC842608C278CFC6529CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				37953027586DB9C147D753D5 /* HumbleCore.framework */,
+				5E061348853BCB6D28A85538 /* HumbleCoreTests.xctest */,
+				50582C75076BCD63D2B241F2 /* HumbleDown.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FD30B2416AC8E5D18E2D0F8D = {
+			isa = PBXGroup;
+			children = (
+				531904FE7830D87B97CF2978 /* Sources */,
+				9E66E7E6DF43DCA253AFB95C /* Tests */,
+				EBEC842608C278CFC6529CBB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		949489438D931D329DFA5BF9 /* HumbleCoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9DD35E832F4BEBBDAB773A6E /* Build configuration list for PBXNativeTarget "HumbleCoreTests" */;
+			buildPhases = (
+				457029B8EDF951E6DD2F2DE1 /* Sources */,
+				275E43F4C6CCB27128A96B4A /* Frameworks */,
+				7A97BFD445A8C0EC7797ECDA /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B473DFE8DA79F01891F081D3 /* PBXTargetDependency */,
+			);
+			name = HumbleCoreTests;
+			packageProductDependencies = (
+			);
+			productName = HumbleCoreTests;
+			productReference = 5E061348853BCB6D28A85538 /* HumbleCoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A43592EB53D1260D1562F167 /* HumbleDown */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E64FE1BCB7B21D08EFA9B390 /* Build configuration list for PBXNativeTarget "HumbleDown" */;
+			buildPhases = (
+				273E14A0FB6ACB931D63BC28 /* Sources */,
+				CE50B8BF1B1DC4EF84A9F979 /* Frameworks */,
+				E66C1C7C70A280218193B7CD /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7783E56D6F59B3B4920B4C2A /* PBXTargetDependency */,
+			);
+			name = HumbleDown;
+			packageProductDependencies = (
+			);
+			productName = HumbleDown;
+			productReference = 50582C75076BCD63D2B241F2 /* HumbleDown.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F6A1B7A7B7A68CB48E5AB9CD /* HumbleCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 876313A0D4BAF5EDA23ECEC6 /* Build configuration list for PBXNativeTarget "HumbleCore" */;
+			buildPhases = (
+				20DB3DE5BC997284ABDDA3F1 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HumbleCore;
+			packageProductDependencies = (
+			);
+			productName = HumbleCore;
+			productReference = 37953027586DB9C147D753D5 /* HumbleCore.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F634FC80258BCBBC267A368A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					949489438D931D329DFA5BF9 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					A43592EB53D1260D1562F167 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = "[\"com.apple.Sandbox\": [\"enabled\": 1]]";
+					};
+					F6A1B7A7B7A68CB48E5AB9CD = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 36FDAD81DBD1801B4B0CF625 /* Build configuration list for PBXProject "HumbleDown" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FD30B2416AC8E5D18E2D0F8D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EBEC842608C278CFC6529CBB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F6A1B7A7B7A68CB48E5AB9CD /* HumbleCore */,
+				A43592EB53D1260D1562F167 /* HumbleDown */,
+				949489438D931D329DFA5BF9 /* HumbleCoreTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		20DB3DE5BC997284ABDDA3F1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A3990E75945387693E230432 /* HTMLParser.swift in Sources */,
+				9DA89383B4B7C076226AFCFB /* Models.swift in Sources */,
+				72DDF5ED8AD7122CD7257508 /* SelectionEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		273E14A0FB6ACB931D63BC28 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FCD20F99B45BC5FE0A036705 /* AppModel.swift in Sources */,
+				2761CC029F5C8A1CAC778248 /* ContentView.swift in Sources */,
+				1A9E9CE57D7E0E0D1E34F6FE /* HumbleBrowserView.swift in Sources */,
+				073FC2EF580B9D07FE2ECBC4 /* HumbleDownApp.swift in Sources */,
+				E114B8F062C382122072AC2A /* HumbleSession.swift in Sources */,
+				0F29CD527060A6F936756B64 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		457029B8EDF951E6DD2F2DE1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0309A04C1091AAAEF46A1E1A /* ParserTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7783E56D6F59B3B4920B4C2A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F6A1B7A7B7A68CB48E5AB9CD /* HumbleCore */;
+			targetProxy = F67F45887C1B81E1CCD2EC45 /* PBXContainerItemProxy */;
+		};
+		B473DFE8DA79F01891F081D3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F6A1B7A7B7A68CB48E5AB9CD /* HumbleCore */;
+			targetProxy = E0E5DF5D3C7EC80309555AF6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0DAF52A1F82545D6DB6839C1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.big-shame-software.HumbleDownTests";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		1443479A65703DF5AAAD0D19 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.big-shame-software.HumbleDownTests";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		958FAF2F38BF3970F41F509F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		980E3E04DDBB506210588FA9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.big-shame-software.HumbleDown.Core";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		BDE8E3B0FD613DE53D157AD1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HumbleDown/HumbleDown.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = HumbleDown;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "N©! Big Shame Software 2026. No rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.big-shame-software.HumbleDown";
+				PRODUCT_NAME = HumbleDown;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		E427AE1A711ABDD4B29E4337 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		E95BC4645C072D67861DE647 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HumbleDown/HumbleDown.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = HumbleDown;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "N©! Big Shame Software 2026. No rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.big-shame-software.HumbleDown";
+				PRODUCT_NAME = HumbleDown;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		FE12D3CD99206AD1C44D11F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.big-shame-software.HumbleDown.Core";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		36FDAD81DBD1801B4B0CF625 /* Build configuration list for PBXProject "HumbleDown" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				958FAF2F38BF3970F41F509F /* Debug */,
+				E427AE1A711ABDD4B29E4337 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		876313A0D4BAF5EDA23ECEC6 /* Build configuration list for PBXNativeTarget "HumbleCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				980E3E04DDBB506210588FA9 /* Debug */,
+				FE12D3CD99206AD1C44D11F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9DD35E832F4BEBBDAB773A6E /* Build configuration list for PBXNativeTarget "HumbleCoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1443479A65703DF5AAAD0D19 /* Debug */,
+				0DAF52A1F82545D6DB6839C1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E64FE1BCB7B21D08EFA9B390 /* Build configuration list for PBXNativeTarget "HumbleDown" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E95BC4645C072D67861DE647 /* Debug */,
+				BDE8E3B0FD613DE53D157AD1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F634FC80258BCBBC267A368A /* Project object */;
+}

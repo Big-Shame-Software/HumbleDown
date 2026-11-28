@@ -1,0 +1,17 @@
+# Build output
+.build/
+.swiftpm/
+build/
+DerivedData/
+
+# Per-user and machine files
+xcuserdata/
+*.xcuserstate
+.DS_Store
+
+# StatusQué working files (local only)
+.statusque/
+
+# Saved Humble pages hold a personal library; keep them out of the repo
+*.html
+!docs/**/*.html

@@ -1,0 +1,78 @@
+name: HumbleDown
+options:
+  bundleIdPrefix: io.github.big-shame-software
+  deploymentTarget:
+    macOS: "27.0"
+  xcodeVersion: "27.2"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "27.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+targets:
+  HumbleCore:
+    type: framework
+    platform: macOS
+    sources:
+      - Sources/HumbleCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.big-shame-software.HumbleDown.Core
+        GENERATE_INFOPLIST_FILE: YES
+        DEFINES_MODULE: YES
+  HumbleDown:
+    type: application
+    platform: macOS
+    attributes:
+      SystemCapabilities:
+        com.apple.Sandbox:
+          enabled: 1
+    sources:
+      - Sources/HumbleApp
+    dependencies:
+      - target: HumbleCore
+        embed: true
+    entitlements:
+      path: HumbleDown/HumbleDown.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.network.client: true
+        com.apple.security.files.user-selected.read-write: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.big-shame-software.HumbleDown
+        PRODUCT_NAME: HumbleDown
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: HumbleDown
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        INFOPLIST_KEY_NSHumanReadableCopyright: "N©! Big Shame Software 2026. No rights reserved."
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_HARDENED_RUNTIME: YES
+  HumbleCoreTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - Tests/HumbleCoreTests
+    dependencies:
+      - target: HumbleCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.big-shame-software.HumbleDownTests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  HumbleDown:
+    build:
+      targets:
+        HumbleDown: all
+        HumbleCoreTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - HumbleCoreTests
