@@ -155,9 +155,11 @@ final class HumbleSession: NSObject, WKNavigationDelegate, WKUIDelegate, WKDownl
                 record("inventory.loaded", detail: "products:\(inventory.products.count);files:\(variants)")
             } catch ImportError.noProducts {
                 status = "No downloadable items found on this page yet. Open a bundle and wait for its formats to appear."
+                problem = "HumbleDown found no products on this page. Wait until the bundle's formats have appeared, then click Load This Bundle again."
                 record("inventory.empty")
             } catch {
                 status = "Could not read this page."
+                problem = "HumbleDown couldn't read this bundle's page. Reload the page and try Load This Bundle again."
                 record("inventory.failed", detail: (error as NSError).domain)
             }
         }
