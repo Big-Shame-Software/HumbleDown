@@ -16,7 +16,7 @@ HumbleDown is not made by, endorsed by or affiliated with Humble Bundle.
 
 ## What it does
 
-- Signs in through Humble's own website, shown inside the app. HumbleDown never sees or stores your password, because you type it on Humble's page. The login is kept in the app's own website data between launches, and **Sign Out of Humble** in the File menu removes it.
+- Signs in through Humble's own website, shown inside the app. HumbleDown never sees or stores your password, because you type it on Humble's page. The login is kept in the app's own website data between launches, and **Sign Out of Humble** in the File menu removes it. What HumbleDown connects to, reads, writes and remembers is listed in [PRIVACY.md](PRIVACY.md).
 - Reads one open bundle with **Load This Bundle**: each product's formats, sizes and checksums.
 - Chooses the files for you with a profile in **Choose Formats By**: **Best Quality** (the default), **Archival**, **Balanced**, **Compact** or **Everything**. **Best Quality** takes one file per product: the first format on a list for that kind of item (comics: CBZ, CBR, PDF, EPUB; books: EPUB, PDF, MOBI; audio: FLAC, ALAC, WAV, M4B, MP3). **Settings** has a **Formats** tab where you reorder the lists.
 - Lets you change any choice by hand: tick or untick products, or tick single formats in the inspector. Choices you make by hand are kept when you change profile.
