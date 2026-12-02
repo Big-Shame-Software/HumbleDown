@@ -71,6 +71,10 @@ final class HumbleSession: NSObject, WKNavigationDelegate, WKUIDelegate, WKDownl
         content.addUserScript(WKUserScript(source: Self.instrumentation, injectionTime: .atDocumentStart, forMainFrameOnly: false))
         let configuration = WKWebViewConfiguration()
         configuration.websiteDataStore = .default()
+#if DEBUG
+        // Screenshot mode never uses or keeps any website data: always signed out, nothing saved.
+        if ScreenshotMode.isActive { configuration.websiteDataStore = .nonPersistent() }
+#endif
         configuration.userContentController = content
         // Humble opens each signed link with window.open after a server round trip;
         // automated clicks have no user gesture, so allow it (handled in createWebViewWith).
@@ -99,6 +103,9 @@ final class HumbleSession: NSObject, WKNavigationDelegate, WKUIDelegate, WKDownl
 
     private func urlChanged(_ url: URL?) {
         guard let url else { return }
+#if DEBUG
+        if freezeForScreenshot { return }
+#endif
         let host = url.host ?? ""
         let parts = url.path.split(separator: "/")
         let wasOnBundlePage = isOnBundlePage
@@ -128,6 +135,15 @@ final class HumbleSession: NSObject, WKNavigationDelegate, WKUIDelegate, WKDownl
         record("session.signed-out", detail: "records:\(records.count)")
         webView.load(URLRequest(url: URL(string: "https://www.humblebundle.com/home/library")!))
     }
+
+#if DEBUG
+    /// Screenshot mode: shows step 2's header as on a bundle page, without loading one.
+    func simulateBundlePageForScreenshot() {
+        freezeForScreenshot = true
+        isSignedIn = true; state = .authenticated; isOnBundlePage = true
+    }
+    @ObservationIgnored private var freezeForScreenshot = false
+#endif
 
     func clearDiagnostics() { diagnostics.removeAll(); captures.removeAll() }
 

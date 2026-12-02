@@ -1,14 +1,14 @@
 ---
 title: Limitations
 verified_version: 0.1.0
-verified_commit: 1ceff83
+verified_commit: v0.1.0
 macos: "27"
-status: draft
+status: final
 ---
 
 # Limitations
 
-What HumbleDown 0.1.0 (unreleased) doesn't do, or hasn't been tested on. Each limitation is stated once here, and the other pages link to it.
+What HumbleDown 0.1.0 doesn't do, or hasn't been tested on. Each limitation is stated once here, and the other pages link to it.
 
 ## Not affiliated with Humble Bundle
 
@@ -72,9 +72,9 @@ Settings ▸ **Formats** lets you reorder lists for comics, books, audio and vid
 
 A stopped or failed file starts again from the beginning. HumbleDown doesn't resume part of a file.
 
-## No Help menu items
+## No help inside the app
 
-HumbleDown has no Help menu items yet. These pages are the documentation.
+The Help menu has one item, **Report an Issue…**, which opens a new issue on GitHub. The documentation is these pages; there is no help window inside the app yet.
 
 ## What HumbleDown changes on your Mac
 

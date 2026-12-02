@@ -2,9 +2,9 @@
 
 All notable changes to HumbleDown are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and HumbleDown uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.1.0] - 2026-12-02
 
-Nothing has been published yet. The first public version will be 0.1.0 (build 1).
+The first public version, build 1. Source only: no prebuilt download.
 
 ### Added
 
@@ -29,6 +29,8 @@ Nothing has been published yet. The first public version will be 0.1.0 (build 1)
 - Items that give a key instead of files are listed under Keys and No Files. HumbleDown never reveals or redeems a key; Open on Humble to Redeem shows the bundle's page.
 
 - An app icon, an About window and empty-state art (Big Shame Software, Library and Utilities).
+
+- Help ▸ Report an Issue… opens a new GitHub issue with HumbleDown's and macOS's versions filled in. Nothing is sent until you submit it.
 
 ### Known issues
 

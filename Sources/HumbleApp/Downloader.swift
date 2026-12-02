@@ -51,11 +51,16 @@ final class Downloader {
     /// added (files already queued or downloaded are skipped), or nil when the folder can't be used.
     @discardableResult
     func add(_ selections: [Selection], from inventory: BundleInventory, bundlePage: URL?, into parent: URL) -> Int? {
-        session.setDestination(parent)
-        guard session.problem == nil else { return nil }
+        if inventory.id != SampleBundle.id {   // the simulated sample needs no folder access
+            session.setDestination(parent)
+            guard session.problem == nil else { return nil }
+        }
         let folder = parent.appendingPathComponent(Sanitizer.filename(inventory.title), isDirectory: true)
         do {
-            try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+            // The simulated sample writes nothing, not even its folder.
+            if inventory.id != SampleBundle.id {
+                try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+            }
         } catch {
             session.problem = "Could not create the folder for this bundle: \(Sanitizer.error(error))"
             return nil
@@ -141,6 +146,16 @@ final class Downloader {
     /// bundle's page, but only while the user isn't using the browser.
     private func fetchLinks() async {
         while !Task.isCancelled {
+            // Simulated sample files get a placeholder link at once; they never touch Humble.
+            if let sample = queue.items.first(where: { $0.state == .needsLink && $0.bundleID == SampleBundle.id }) {
+                try? await Task.sleep(for: .milliseconds(250))
+                queue.update(sample.id) {
+                    $0.state = .ready; $0.message = nil; $0.linkFetchedAt = Date()
+                    $0.link = URL(string: "https://example.invalid/simulated/\(sample.variant.fileName ?? "file")")
+                }
+                startTransfers()
+                continue
+            }
             if let bundleID = session.isOnBundlePage ? session.currentBundleID : nil,
                let item = queue.nextNeedingLink(inBundle: bundleID) {
                 // The page may still be loading: wait for its format buttons before clicking.
@@ -212,6 +227,10 @@ final class Downloader {
             }
             queue.update(item.id) { $0.state = .downloading; $0.bytesReceived = 0 }
             let id = item.id, token = UUID()
+            if item.bundleID == SampleBundle.id {
+                transfers[id] = (token, Task { [weak self] in await self?.simulateTransfer(item, token: token) })
+                continue
+            }
             let task = Task { [weak self] in
                 guard let self else { return }
                 let result = await session.transfer(
@@ -229,6 +248,33 @@ final class Downloader {
                 finish(id, token: token, with: result)
             }
             transfers[id] = (token, task)
+        }
+    }
+
+    /// Simulated download for the sample bundle: progress at about 40 MB/s, no network and no file.
+    /// One product ends with a note and one with a failure, so every state can be shown.
+    private func simulateTransfer(_ item: QueueItem, token: UUID) async {
+        let size = max(item.variant.fileSize ?? 1_000_000, 1)
+        let step = Int64(40_000_000 / 4)
+        var received: Int64 = 0
+        let failAt = item.product.id == SampleBundle.simulatedFailureProductID ? size / 3 : Int64.max
+        while received < size {
+            try? await Task.sleep(for: .milliseconds(250))
+            if Task.isCancelled { finish(item.id, token: token, with: TransferResult(outcome: .cancelled)); return }
+            received = min(size, received + step)
+            if received >= failAt {
+                finish(item.id, token: token, with: TransferResult(outcome: .failed, message: "Simulated failure: the download stopped partway."))
+                return
+            }
+            queue.update(item.id) { $0.bytesReceived = received; $0.bytesExpected = size }
+        }
+        if item.product.id == SampleBundle.simulatedWarningProductID {
+            queue.update(item.id) { $0.state = .checking }
+            try? await Task.sleep(for: .milliseconds(600))
+            finish(item.id, token: token, with: TransferResult(outcome: .keptChecksumDiffers,
+                   message: "Simulated: complete and intact, but differs from Humble's listing (MD5)."))
+        } else {
+            finish(item.id, token: token, with: TransferResult(outcome: .verified))
         }
     }
 

@@ -1,16 +1,16 @@
 ---
 title: Troubleshooting
 verified_version: 0.1.0
-verified_commit: 1ceff83
+verified_commit: v0.1.0
 macos: "27"
-status: draft
+status: final
 ---
 
 # Troubleshooting
 
 Something not working is usually our doing, or Humble's page changing under us. Find your symptom, then try the checks in order: the cheapest comes first.
 
-*Written for HumbleDown 0.1.0 (unreleased) on macOS 27.*
+*Written for HumbleDown 0.1.0 on macOS 27.*
 
 HumbleDown works by driving Humble's own website, so when Humble changes its site, several of these can start to fail until HumbleDown is updated. See [Limitations](limitations.md).
 

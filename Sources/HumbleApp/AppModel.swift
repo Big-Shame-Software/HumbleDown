@@ -100,6 +100,9 @@ final class AppModel {
             }
         }
         downloader.browserInUse = { [weak self] in self?.step != .download }
+#if DEBUG
+        ScreenshotMode.prepare(self)
+#endif
     }
 
     var step: Step {
@@ -146,6 +149,21 @@ final class AppModel {
         showingBrowser = false
         downloader.pump()
     }
+
+    /// Debug: loads the made-up sample bundle (for screenshots). Its downloads are simulated.
+    func loadSampleBundle() {
+        acceptLiveInventory(SampleBundle.inventory())
+    }
+    var isSample: Bool { inventory?.id == SampleBundle.id }
+
+#if DEBUG
+    /// Screenshot mode: queues the sample's selected files without asking for a folder (nothing is written).
+    func startSampleDownloadForScreenshot() {
+        guard let inventory, isSample else { return }
+        downloader.add(selections.filter { !$0.selectedVariantIDs.isEmpty }, from: inventory, bundlePage: nil,
+                       into: FileManager.default.temporaryDirectory)
+    }
+#endif
 
     func loadOpenBundle() {
         humbleSession.importVisibleDocument { [weak self] inventory in self?.acceptLiveInventory(inventory) }

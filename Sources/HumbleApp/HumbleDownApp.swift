@@ -1,4 +1,5 @@
 import SwiftUI
+import BSSFeedback
 import HumbleCore
 
 @main
@@ -10,6 +11,7 @@ struct HumbleDownApp: App {
         }
         .defaultSize(width: 1200, height: 780)
         .commands { AppCommands(model: model) }
+        .commands { FeedbackCommands(repository: "Big-Shame-Software/HumbleDown") }
         Settings { SettingsView(model: model) }
         Window("About HumbleDown", id: "about") { AboutView() }
             .windowResizability(.contentSize)

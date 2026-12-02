@@ -69,9 +69,11 @@ struct StepIndicator: View {
                     Text(step.title)
                         .font(.callout.weight(step == current ? .semibold : .regular))
                         .foregroundStyle(step == current ? .primary : .secondary)
+                        .lineLimit(1)
                 }
             }
         }
+        .fixedSize()   // never wrap a step's name; the header gives way instead
         .accessibilityElement(children: .combine)
         .accessibilityLabel("Step \(current.rawValue) of 3: \(current.title)")
     }

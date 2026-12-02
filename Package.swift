@@ -9,9 +9,13 @@ let package = Package(
         .executable(name: "humble-inventory", targets: ["InventoryCLI"]),
         .library(name: "HumbleCore", targets: ["HumbleCore"])
     ],
+    dependencies: [
+        // Fixed-version copy of Big Shame Gadgets (Scripts/update-gadgets.sh), for Help ▸ Report an Issue….
+        .package(path: "Packages/Gadgets"),
+    ],
     targets: [
         .target(name: "HumbleCore"),
-        .executableTarget(name: "HumbleDown", dependencies: ["HumbleCore"], path: "Sources/HumbleApp"),
+        .executableTarget(name: "HumbleDown", dependencies: ["HumbleCore", .product(name: "BSSFeedback", package: "Gadgets")], path: "Sources/HumbleApp"),
         .executableTarget(name: "InventoryCLI", dependencies: ["HumbleCore"]),
         .testTarget(name: "HumbleCoreTests", dependencies: ["HumbleCore"])
     ]

@@ -1,16 +1,16 @@
 ---
 title: Quick Start
 verified_version: 0.1.0
-verified_commit: 1ceff83
+verified_commit: v0.1.0
 macos: "27"
-status: draft
+status: final
 ---
 
 # Quick Start: download a bundle
 
 You will sign in to Humble, load one bundle you bought and download its files into a folder. The time depends on the bundle's size and your connection.
 
-*Written for HumbleDown 0.1.0 (unreleased) on macOS 27.*
+*Written for HumbleDown 0.1.0 on macOS 27.*
 
 ## Before you start
 
@@ -26,7 +26,12 @@ Open the **HumbleDown** app.
 
 You should see: a window titled **HumbleDown**. At the top, a step bar reads **Sign In**, **Open a Bundle**, **Download**, with **Sign In** highlighted. Under it, the line "Sign in to Humble Bundle" and Humble's own page.
 
-[SHOT: quick-start-1-sign-in, the window at step 1 with the step bar, the line "Sign in to Humble Bundle" and Humble's sign-in page]
+<picture>
+  <source srcset="images/quick-start-1-sign-in-dark.png" media="(prefers-color-scheme: dark)">
+  <img src="images/quick-start-1-sign-in-light.png" alt="The HumbleDown window at step 1: the step bar with Sign In highlighted, the line Sign in to Humble Bundle, and Humble's general sign-in page below it" width="1200">
+</picture>
+
+*Humble's own sign-in page, signed out.*
 
 If you already signed in on an earlier launch, you will see step 2 instead. Go to step 3.
 
@@ -44,7 +49,12 @@ Click a bundle in your library.
 
 You should see: the bundle's page. Wait until its formats have appeared on the page. The line reads "Load this bundle", and **Load This Bundle** is available.
 
-[SHOT: quick-start-2-bundle-page, the window at step 2 on a bundle's page with the "Load this bundle" line and the Load This Bundle button]
+<picture>
+  <source srcset="images/quick-start-2-bundle-page-dark.png" media="(prefers-color-scheme: dark)">
+  <img src="images/quick-start-2-bundle-page-light.png" alt="The top of the HumbleDown window at step 2: the step bar with Open a Bundle highlighted, the line Load this bundle, and the Load This Bundle button at the right" width="1200">
+</picture>
+
+*Cropped above the web page.*
 
 ## 4. Load the bundle
 
@@ -52,7 +62,12 @@ Click **Load This Bundle** (or press ⌘L, Command-L).
 
 You should see: the step bar moves to **Download**, and the window title becomes the bundle's name. The list shows each product with a ticked box, its format in the **Format** column and its size. Above the list, a line such as "34 products · 55 files available".
 
-[SHOT: quick-start-3-product-list, the Download step with the product list, the Format and Size columns and the bottom bar]
+<picture>
+  <source srcset="images/quick-start-3-product-list-dark.png" media="(prefers-color-scheme: dark)">
+  <img src="images/quick-start-3-product-list-light.png" alt="The Download step with the simulated sample bundle: a sidebar of filters, a product list with ticked checkboxes, formats and sizes, an inspector showing one book's formats, and a Download 10 Files button" width="1200">
+</picture>
+
+*Simulated sample bundle: made-up titles, nothing is downloaded.*
 
 ## 5. Look at one choice
 
@@ -74,7 +89,12 @@ Pick a folder in the dialog, then click **Save Downloads Here**.
 
 You should see: a progress bar above the bottom bar, with a line such as "3.2 GB of 10.1 GB · 12 of 34 files · 24 MB/s · about 4 min left". In the list, each product's **Status** changes as its files go through **Getting link**, **Queued**, **Downloading** and **Checking**. The bottom bar reads "Saves to" and your folder's name.
 
-[SHOT: quick-start-4-downloading, the product list with a progress bar, mixed Status values and the Stop All button]
+<picture>
+  <source srcset="images/quick-start-4-downloading-dark.png" media="(prefers-color-scheme: dark)">
+  <img src="images/quick-start-4-downloading-light.png" alt="The product list while the simulated sample downloads: per-row progress bars and states (Downloaded, Failed, Queued), an overall progress bar with size, files, speed and time left, and Retry Failed, Stop All and Queue 10 Files buttons" width="1200">
+</picture>
+
+*Simulated sample bundle: the downloads are simulated.*
 
 ## 8. Wait for the run to finish
 

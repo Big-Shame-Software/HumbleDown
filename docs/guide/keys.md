@@ -1,9 +1,9 @@
 ---
 title: Find keys and items without files
 verified_version: 0.1.0
-verified_commit: 1ceff83
+verified_commit: v0.1.0
 macos: "27"
-status: draft
+status: final
 ---
 
 # Find keys and items without files
@@ -12,7 +12,7 @@ By the end you will know which items in a bundle give a key or have nothing to d
 
 Some bundle items give a key instead of files. HumbleDown lists them but never reveals or redeems a key, because revealing a key on Humble can't be undone.
 
-*Describes HumbleDown 0.1.0 (unreleased).*
+*Describes HumbleDown 0.1.0.*
 
 ## Before you start
 

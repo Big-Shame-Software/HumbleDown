@@ -1,9 +1,9 @@
 ---
 title: Choose which formats to download
 verified_version: 0.1.0
-verified_commit: 1ceff83
+verified_commit: v0.1.0
 macos: "27"
-status: draft
+status: final
 ---
 
 # Choose which formats to download
@@ -12,7 +12,7 @@ By the end you will have the files you want ticked, by profile or by hand. It ta
 
 A bundle often offers one product in several formats. HumbleDown ticks files for you, and you can change any of them.
 
-*Describes HumbleDown 0.1.0 (unreleased).*
+*Describes HumbleDown 0.1.0.*
 
 ## Before you start
 
@@ -62,7 +62,10 @@ Open Settings (HumbleDown menu ▸ **Settings…**, or ⌘, Command-Comma) and c
 
 You should see: the format moves one place in its numbered list, and **Restore Default Order** becomes available. Products you haven't changed by hand are re-chosen at once, if a bundle is loaded.
 
-[SHOT: choose-formats-1-settings-formats, the Formats tab of Settings with the Comics, Books, Audio and Video lists, arrows and Restore Default Order]
+<picture>
+  <source srcset="../images/choose-formats-1-settings-formats-dark.png" media="(prefers-color-scheme: dark)">
+  <img src="../images/choose-formats-1-settings-formats-light.png" alt="The Formats tab of Settings: the explanation of Best Quality, then numbered lists for Comics and Books, each row with up and down arrows" width="500">
+</picture>
 
 ## What each profile picks
 

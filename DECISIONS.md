@@ -169,3 +169,27 @@ Made by: lead (Claude Opus 5.5)
 **Alternatives:** A marquee sign alone (says less about the app); AI concept art (concept only under the guide).
 **Consequences:** At 16 pt the icon is a silhouette (box and arrow), as §7 asks.
 **Verified:** Rendered at 512, 32 and 16 px and inspected; Debug build shows the icon in the bundle (2026-12-01). Works in use: the owner saw the icon and About window on screen, 2026-12-01 (a stale macOS icon cache needed `lsregister -f` once).
+
+## D-0015 — Help ▸ Report an Issue… and a simulated sample bundle for screenshots
+Date: 2026-12-01
+Status: Implemented
+Approval: User-approved (works, 2026-12-01)
+Made by: lead (Claude Opus 5.5)
+
+**Decision:** Vendor Big Shame Gadgets into `Packages/Gadgets` (fingerprint ac05df893915, refreshed only with `Scripts/update-gadgets.sh`) and add `FeedbackCommands(repository: "Big-Shame-Software/HumbleDown")`, giving Help ▸ Report an Issue…, which opens a new GitHub issue with the app and macOS versions filled in and sends nothing itself. Recorded as `want` in the Gadgets adoption file. Add `SampleBundle` (HumbleCore): an invented 11-product bundle (books, comics, audio, an HQ PDF, a key-only item) loaded from Debug ▸ Load Sample Bundle (Simulated). Its downloads are simulated in `Downloader` (progress at about 40 MB/s, one note, one failure, no network, no files or folders written), and the window labels it "Simulated sample: made-up titles, nothing is downloaded".
+**Why:** The feedback-menus skill's standard hookup for a published Big Shame app. Screenshots must not show the owner's real purchases.
+**Alternatives:** Linking Gadgets by path (the skill prefers vendoring); covering real titles in screenshots (error-prone).
+**Consequences:** The issue link only works once the public repository exists. The sample is Debug-only; steps 1 and 2 still show Humble's own pages.
+**Verified:** Debug and Release builds, 76 tests (3 for the sample), identity gate clean, 2026-12-01. Works in use: the owner loaded the sample bundle and checked it on screen, 2026-12-01. The Report an Issue link itself is unchecked until the public repository exists.
+
+## D-0016 — Screenshots by Debug screenshot mode; layout fixes found in them
+Date: 2026-12-02
+Status: Implemented
+Approval: User-approved (owner asked Claude to take the screenshots and gave the go-ahead for the sequence, 2026-12-02)
+Made by: lead (Claude Opus 5.5)
+
+**Decision:** Debug builds read `-ScreenshotState` and `-ScreenshotAppearance` launch arguments and open straight into each documented state (sign-in, step 2 header, product list, downloading, Downloads list, Settings ▸ Formats, About), using the simulated sample bundle and a private web store. `Scripts/screenshots/take-screenshots.sh` runs a separate copy with its own bundle ID and captures only that copy's window. The shots showed real layout bugs, fixed in the app: the step bar wrapped letter by letter when the middle column was narrow (now never wraps), the inspector took too much width (now 240–380 pt), the bottom bar's summary wrapped, a clipped note line in the Downloads list, and "Add N Files to Queue" truncated (now "Queue N Files").
+**Why:** The owner revised the rule (2026-12-02): Claude may shoot and drive the screen after warning, app window only, never the desktop. Launch-argument states need no clicks.
+**Alternatives:** The owner shooting by hand; driving the app with clicks (takes the screen).
+**Consequences:** Re-shoot after UI changes with the script, after warning the owner.
+**Verified:** 14 shots captured and inspected (no account details: sign-in page signed out with a private store; step 2 cropped above the web page), identity gate clean, Debug and Release builds, 76 tests.

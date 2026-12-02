@@ -3,10 +3,11 @@ import HumbleCore
 
 struct SettingsView: View {
     @Bindable var model: AppModel
+    @State private var tab = UserDefaults.standard.string(forKey: "ScreenshotState") == "settings-formats" ? "formats" : "general"
     var body: some View {
-        TabView {
-            Tab("General", systemImage: "gearshape") { GeneralSettings(model: model) }
-            Tab("Formats", systemImage: "list.number") { FormatSettings(model: model) }
+        TabView(selection: $tab) {
+            Tab("General", systemImage: "gearshape", value: "general") { GeneralSettings(model: model) }
+            Tab("Formats", systemImage: "list.number", value: "formats") { FormatSettings(model: model) }
         }
         .frame(width: 500)
     }

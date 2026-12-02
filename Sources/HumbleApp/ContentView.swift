@@ -23,6 +23,9 @@ struct ContentView: View {
         .fileImporter(isPresented: $model.showingFolderPicker, allowedContentTypes: [.folder], allowsMultipleSelection: false, onCompletion: model.folderPicked)
         .fileDialogMessage("Choose where HumbleDown saves your downloads. Each bundle gets its own folder inside it.")
         .fileDialogConfirmationLabel("Save Downloads Here")
+#if DEBUG
+        .modifier(ScreenshotWindowOpener())
+#endif
     }
 }
 
@@ -51,6 +54,7 @@ private struct DownloadStepView: View {
             }
             .navigationSplitViewColumnWidth(min: 520, ideal: 700)
         } detail: {
+            Group {
             if model.section != .downloads, let selection = model.selectedSelection { InspectorView(model: model, selection: selection) }
             else if model.section == .downloads { ContentUnavailableView("Downloads", systemImage: "arrow.down.circle", description: Text("Every file you've added, from every bundle. Files keep downloading while you open another bundle.")) }
             else if model.selectedProductIDs.count > 1 {
@@ -58,6 +62,8 @@ private struct DownloadStepView: View {
                                        description: Text("Right-click them to download, select or retry them together."))
             }
             else { ContentUnavailableView("No Product Selected", systemImage: "doc", description: Text("Click a product to see its formats.")) }
+            }
+            .navigationSplitViewColumnWidth(min: 240, ideal: 280, max: 380)
         }
         .toolbar {
             ToolbarItem(placement: .navigation) {
@@ -86,8 +92,8 @@ private struct ProductList: View {
         VStack(spacing: 0) {
             HStack(alignment: .firstTextBaseline) {
                 StepIndicator(current: .download)
-                Spacer()
-                Text(summary).foregroundStyle(.secondary)
+                Spacer(minLength: 12)
+                Text(summary).foregroundStyle(.secondary).lineLimit(1)
             }
             .padding(.horizontal, 14).padding(.top, 10)
             HStack(spacing: 8) {
@@ -95,6 +101,14 @@ private struct ProductList: View {
                     .help("Select every product listed for download.")
                 Button("Select None") { model.setAllIncluded(false) }
                     .help("Select no products for download.")
+                if model.isSample {
+                    Label("Simulated Sample", systemImage: "testtube.2")
+                        .font(.callout.weight(.medium))
+                        .padding(.horizontal, 8).padding(.vertical, 2)
+                        .background(.quaternary, in: Capsule())
+                        .help("Made-up titles; nothing is downloaded. Loaded from Debug ▸ Load Sample Bundle (Simulated) for screenshots.")
+                        .accessibilityLabel("Simulated sample: made-up titles, nothing is downloaded")
+                }
                 Spacer()
                 if model.keyOnlyCount > 0, model.section != .keys {
                     Button { model.section = .keys } label: {
@@ -205,7 +219,7 @@ struct DownloadBar: View {
                 VStack(alignment: .leading, spacing: 3) {
                     if showsSelection {
                         Text("\(model.selectedFileCount) file\(model.selectedFileCount == 1 ? "" : "s") selected from \(model.selectedCount) of \(model.selections.count) products · \(ByteCountFormatter.string(fromByteCount: model.selectedBytes, countStyle: .file))")
-                            .fontWeight(.medium).monospacedDigit()
+                            .fontWeight(.medium).monospacedDigit().lineLimit(1)
                     }
                     HStack(spacing: 6) {
                         Image(systemName: "folder").foregroundStyle(.secondary)
@@ -243,7 +257,7 @@ struct DownloadBar: View {
     private var downloadTitle: String {
         let count = model.selectedFileCount
         let files = count == 1 ? "1 File" : "\(count) Files"
-        return downloader.isBusy ? "Add \(files) to Queue" : "Download \(files)"
+        return downloader.isBusy ? "Queue \(files)" : "Download \(files)"
     }
 }
 
@@ -388,7 +402,8 @@ private struct QueueRow: View {
                     ProgressView(value: item.fraction ?? 0)
                         .accessibilityLabel("Downloading \(item.product.title)")
                 }
-                Text(detail).font(.caption).foregroundStyle(item.state == .failed ? .red : .secondary).lineLimit(2)
+                Text(detail).font(.caption).foregroundStyle(item.state == .failed ? .red : .secondary)
+                    .lineLimit(3).fixedSize(horizontal: false, vertical: true)
             }
             Spacer()
             switch item.state {

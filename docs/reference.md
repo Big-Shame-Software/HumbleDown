@@ -1,14 +1,14 @@
 ---
 title: Reference
 verified_version: 0.1.0
-verified_commit: 1ceff83
+verified_commit: v0.1.0
 macos: "27"
-status: draft
+status: final
 ---
 
 # Reference
 
-Every menu item, button, setting and shortcut in HumbleDown 0.1.0 (unreleased), in the order you meet them. For steps, see the [Quick Start](quick-start.md) and the task guides.
+Every menu item, button, setting and shortcut in HumbleDown 0.1.0, in the order you meet them. For steps, see the [Quick Start](quick-start.md) and the task guides.
 
 Debug builds, made from the source in the Debug configuration, add a **Debug** menu and a **Diagnostics** window for developers. They are not part of a normal build and are not described here.
 
@@ -123,6 +123,12 @@ Where: View ▸ (the first seven items)
 What it does: chooses what the middle column shows: all products, only one kind, only items without files, or the **Downloads** list. A checkmark shows the current one.
 Shortcut: ⌘1 to ⌘7 (Command-1 to Command-7), in that order.
 Heads up: available only at the **Download** step, and only for kinds the loaded bundle contains. **All Items** and **Downloads** are always available there. The system's own View items follow them.
+
+## Help menu
+
+### Report an Issue…
+
+Opens a new issue for HumbleDown on GitHub in your browser, with HumbleDown's version and build and your macOS version filled in, and headings for what happened, what you expected and the steps to see it again. HumbleDown sends nothing itself: you read and edit the issue, then submit it on GitHub, or close the page.
 
 ## Windows and steps
 
@@ -257,9 +263,9 @@ What it does: the same as File ▸ **Show Downloads in Finder**.
 Where: bottom bar, shown while the queue is busy (stop symbol)
 What it does: the same as File ▸ **Stop All Downloads**.
 
-### Download N Files / Add N Files to Queue
+### Download N Files / Queue N Files
 Where: bottom bar, right, in the product list (not in the **Downloads** list)
-What it does: adds the ticked files to the queue. It reads **Add N Files to Queue** while the queue is busy, and "1 File" when there is one.
+What it does: adds the ticked files to the queue. It reads **Queue N Files** while the queue is busy, and "1 File" when there is one.
 Shortcut: ⌘D (Command-D), as File ▸ **Download Ticked Files**.
 Heads up: unavailable when no file is ticked.
 
@@ -355,7 +361,10 @@ What it does: shows the reason. Messages you may meet:
 Where: HumbleDown menu ▸ About HumbleDown
 What it does: shows the app icon, "HumbleDown", the version (for example "Version 0.1.0 (1)", version and build number), the line "Gets the bundles you bought off Humble's shelf and onto your disk, in the best format, all at once.", "Filed under: Utilities, File Management", the Big Shame Software mark, "N©! Big Shame Software 2026" and "a Big Shame Software app · public domain".
 
-[SHOT: about-1-window, the About window with the icon, version, shelf line, publisher mark and N©! line]
+<picture>
+  <source srcset="images/about-1-window-dark.png" media="(prefers-color-scheme: dark)">
+  <img src="images/about-1-window-light.png" alt="The About window: the HumbleDown icon with a starburst, version 0.1.0 (1), the line Filed under: Utilities, File Management, the Big Shame Software mark and the N©! line" width="360">
+</picture>
 
 ## What HumbleDown remembers
 

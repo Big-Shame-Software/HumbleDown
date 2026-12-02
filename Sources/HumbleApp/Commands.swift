@@ -60,6 +60,8 @@ struct AppCommands: Commands {
         }
 #if DEBUG
         CommandMenu("Debug") {
+            Button("Load Sample Bundle (Simulated)") { model.loadSampleBundle() }
+            Divider()
             Button("Diagnostics") { openWindow(id: "diagnostics") }
                 .keyboardShortcut("d", modifiers: [.command, .option])
             Button("Test Small EPUB") { model.humbleSession.downloadSmallestVisibleEPUB() }

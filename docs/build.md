@@ -1,14 +1,14 @@
 ---
 title: Build
 verified_version: 0.1.0
-verified_commit: 1ceff83
+verified_commit: v0.1.0
 macos: "27"
-status: draft
+status: final
 ---
 
 # Build
 
-How to build HumbleDown 0.1.0 (unreleased) from source and run its tests. No prebuilt binaries are published, so this is the only way to get the app.
+How to build HumbleDown 0.1.0 from source and run its tests. No prebuilt binaries are published, so this is the only way to get the app.
 
 ## Requirements
 

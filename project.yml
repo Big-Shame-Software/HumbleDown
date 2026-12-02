@@ -14,6 +14,11 @@ settings:
     CODE_SIGN_STYLE: Automatic
     CODE_SIGN_IDENTITY: "-"
     DEVELOPMENT_TEAM: ""
+packages:
+  # Fixed-version copy of Big Shame Gadgets, for Help ▸ Report an Issue… (BSSFeedback). Refresh it with
+  # Scripts/update-gadgets.sh; never edit Packages/Gadgets by hand.
+  Gadgets:
+    path: Packages/Gadgets
 targets:
   HumbleCore:
     type: framework
@@ -39,6 +44,8 @@ targets:
     dependencies:
       - target: HumbleCore
         embed: true
+      - package: Gadgets
+        product: BSSFeedback
     entitlements:
       path: HumbleDown/HumbleDown.entitlements
       properties:

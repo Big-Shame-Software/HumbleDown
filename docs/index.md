@@ -1,16 +1,16 @@
 ---
 title: HumbleDown documentation
 verified_version: 0.1.0
-verified_commit: 1ceff83
+verified_commit: v0.1.0
 macos: "27"
-status: draft
+status: final
 ---
 
 # HumbleDown documentation
 
 HumbleDown is a macOS app that downloads the files of a Humble Bundle you bought, picking one format per product by rules you can change.
 
-These pages describe HumbleDown 0.1.0 (unreleased) on macOS 27. HumbleDown is published as source only, with no prebuilt download, so you build it yourself first: see [Build](build.md).
+These pages describe HumbleDown 0.1.0 on macOS 27. HumbleDown is published as source only, with no prebuilt download, so you build it yourself first: see [Build](build.md).
 
 HumbleDown is not made by, endorsed by or affiliated with Humble Bundle. It depends on how Humble's website is built inside, and can stop working when Humble changes its site. Read [Limitations](limitations.md) before you spend time on it.
 
@@ -33,4 +33,4 @@ HumbleDown is not made by, endorsed by or affiliated with Humble Bundle. It depe
 
 ## Documentation version
 
-Documentation version 0.1.0 (unreleased), checked against commit `1ceff83` on macOS 27.
+Documentation version 0.1.0, checked against the v0.1.0 release on macOS 27.

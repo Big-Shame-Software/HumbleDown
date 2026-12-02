@@ -1,16 +1,16 @@
 ---
 title: Download several bundles and manage the queue
 verified_version: 0.1.0
-verified_commit: 1ceff83
+verified_commit: v0.1.0
 macos: "27"
-status: draft
+status: final
 ---
 
 # Download several bundles and manage the queue
 
 By the end you will have added a second bundle while the first is still downloading, and know how to stop, retry and clear files. Files from every bundle share one queue.
 
-*Describes HumbleDown 0.1.0 (unreleased).*
+*Describes HumbleDown 0.1.0.*
 
 ## Before you start
 
@@ -19,7 +19,7 @@ By the end you will have added a second bundle while the first is still download
 
 ## 1. Add a bundle's files to the queue
 
-With a bundle loaded and its files ticked, click **Download N Files**. While the queue is busy, this button reads **Add N Files to Queue**.
+With a bundle loaded and its files ticked, click **Download N Files**. While the queue is busy, this button reads **Queue N Files**.
 
 You should see: the files join the end of the queue. HumbleDown first collects a link for each file from the bundle's page on Humble, one at a time, so each file passes through **Waiting for link** and **Getting link** before it downloads.
 
@@ -33,7 +33,7 @@ You should see: the second bundle's products. The **Downloads** item in the side
 
 ## 3. Add the second bundle's files
 
-Click **Add N Files to Queue**.
+Click **Queue N Files**.
 
 You should see: the progress bar and totals above the bottom bar now include both bundles.
 
@@ -45,7 +45,12 @@ Click **Downloads** in the sidebar (or press ⌘7, Command-7).
 
 You should see: every file you've added, grouped under its bundle's name. Each row shows the product, its format, a progress bar while it downloads, and a line such as "1.2 GB of 2.4 GB". Finished rows read "Downloaded" and the size.
 
-[SHOT: download-queue-1-downloads-list, the Downloads list with two bundles, mixed states and the bottom bar]
+<picture>
+  <source srcset="../images/download-queue-1-downloads-list-dark.png" media="(prefers-color-scheme: dark)">
+  <img src="../images/download-queue-1-downloads-list-light.png" alt="The Downloads list for the simulated sample: files grouped under the bundle's name, most Downloaded, one Failed with a Retry button, one with a note about Humble's listing, and the overall progress bar" width="1200">
+</picture>
+
+*Simulated sample bundle: the downloads are simulated.*
 
 The line under the progress bar shows bytes done and total, files finished, speed and time left while files are downloading. When nothing is left it ends with "all done", or "finished with problems" if any file failed.
 

@@ -8,11 +8,11 @@
 
 HumbleDown is a native macOS app that signs in to your Humble Bundle library, lists a bundle you bought, picks one format per product by rules you can change, and downloads the files into a folder named after the bundle.
 
-Humble's bundle page puts each file behind its own download button, and some bundles have a great many buttons. We wanted something else to do the clicking, and writing an app took much longer than the clicking would have. This is version 0.1.0, not yet released, and it is published as source only with no prebuilt download, so you'll need macOS 27 and Xcode 27 to build it.
+Humble's bundle page puts each file behind its own download button, and some bundles have a great many buttons. We wanted something else to do the clicking, and writing an app took much longer than the clicking would have. This is version 0.1.0, published as source only with no prebuilt download, so you'll need macOS 27 and Xcode 27 to build it.
 
 HumbleDown is not made by, endorsed by or affiliated with Humble Bundle.
 
-*Version 0.1.0 (unreleased). Written for the code at commit `1ceff83`.*
+*Version 0.1.0.*
 
 ## What it does
 
@@ -37,7 +37,6 @@ HumbleDown is not made by, endorsed by or affiliated with Humble Bundle.
 - The queue is not saved when you quit. Files that were not finished have to be added again.
 - It sorts products into comics, books and so on by the formats they offer, so a comic offered only as PDF and EPUB counts as a book.
 - **Balanced** picks the same file as **Best Quality** in this version.
-- It has no Help menu items yet.
 - It writes only into the folder you choose. It doesn't delete or rename your existing files.
 - We don't know how long Humble's signed download links stay valid; Humble doesn't say. HumbleDown fetches a new link before a download starts if its link is more than 30 minutes old, and fetches another when Humble rejects one.
 - HumbleDown clicks download buttons on Humble's own page for you. That automation may not fit Humble's terms of service; we haven't checked, and we make no claim either way. You use it with your own account, at your own risk.
@@ -46,7 +45,7 @@ The full list is on the [Limitations page](docs/limitations.md).
 
 ## Use
 
-Version 0.1.0 is not released, so build the app first (see Build below).
+There is no prebuilt download, so build the app first (see Build below).
 
 1. Open **HumbleDown**. You should see: Humble's sign-in page, with **Sign In** highlighted in the step bar.
 2. Sign in on Humble's page. You should see: the step bar moves to **Open a Bundle**, and your library appears.
@@ -105,7 +104,7 @@ HumbleDown uses [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html)
 
 ## How to help
 
-Please open an issue on this repository. The most useful report says what kind of bundle it was, and what the progress line under the progress bar and the issues list (the **Failed** or **Note** button beside it) said. Please leave out account details and download links. We don't take pull requests: the repository accepts commits only from its own bot, with UTC time stamps, and an outside commit would break that and would need a public-domain dedication. An issue is the way in.
+Please open an issue on this repository: **Help ▸ Report an Issue…** opens a new issue with HumbleDown's version and your macOS version filled in, and nothing is sent until you submit it on GitHub. The most useful report says what kind of bundle it was, and what the progress line under the progress bar and the issues list (the **Failed** or **Note** button beside it) said. Please leave out account details and download links. We don't take pull requests: the repository accepts commits only from its own bot, with UTC time stamps, and an outside commit would break that and would need a public-domain dedication. An issue is the way in.
 
 ## Credits and thanks
 
