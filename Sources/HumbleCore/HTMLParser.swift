@@ -70,20 +70,10 @@ public struct HumbleHTMLParser: Sendable {
 
         let products = order.compactMap { key -> Product? in
             guard let value = grouped[key] else { return nil }
-            let type = classify(value.variants.map(\.format))
+            let type = ContentType.classify(value.variants.map(\.format))
             return Product(id: stableID(key), title: value.title, contentType: type, variants: value.variants)
         }
         return BundleInventory(id: stableID(title), title: title, sourceFilename: sourceFilename, products: products)
-    }
-
-    private func classify(_ formats: [FileFormat]) -> ContentType {
-        if formats.contains(.cbz) || formats.contains(.cbr) { return .comic }
-        if formats.contains(where: { [.flac, .alac, .wav, .m4b, .mp3].contains($0) }) { return .audio }
-        if formats.contains(where: { [.epub, .mobi, .pdf].contains($0) }) { return .book }
-        if formats.contains(.mp4) { return .video }
-        if formats.contains(where: { [.dmg, .pkg].contains($0) }) { return .software }
-        if formats.contains(.zip) { return .asset }
-        return .unknown
     }
 
     private func isSize(_ value: String) -> Bool {

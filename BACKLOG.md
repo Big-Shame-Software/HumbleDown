@@ -2,15 +2,15 @@
 
 Format statusque-backlog/1. Every known idea, task, bug and open question, one entry each. No ranking here. Sources: the 2026-11-28 code and compliance audit, docs/AUTHENTICATED-DOWNLOAD-INVESTIGATION.md, and the bss-release checklist.
 
-## [bug] dl-first-only: Download Selected downloads only the first format of the first product {status: open, severity: major, area: downloads, opened: 2026-11-28}
+## [bug] dl-first-only: Download Selected downloads only the first format of the first product {status: done, severity: major, area: downloads, opened: 2026-11-28, closed: 2026-11-28}
 beginAutomatedDownloads takes plan.first and formats[0]; everything else selected is skipped without telling the user. Needs a queue over every selected variant, a limit on how many run at once, and a result for each item.
 Source: Sources/HumbleApp/HumbleSession.swift:98
 
-## [bug] dl-wrong-format: Link resolver can fall back to a different format {status: open, severity: major, area: downloads, opened: 2026-11-28}
+## [bug] dl-wrong-format: Link resolver can fall back to a different format {status: done, severity: major, area: downloads, opened: 2026-11-28, closed: 2026-11-28}
 `urls.find(...) || urls[0]` returns any link when the wanted extension is missing, so a PDF can arrive when EPUB was chosen. Require a matching extension.
 Source: Sources/HumbleApp/HumbleSession.swift:121
 
-## [bug] dl-wrong-card: Link resolver can pick another product's button {status: open, severity: major, area: downloads, opened: 2026-11-28}
+## [bug] dl-wrong-card: Link resolver can pick another product's button {status: done, severity: major, area: downloads, opened: 2026-11-28, closed: 2026-11-28}
 It finds a div whose text equals the title, then walks up to 12 parents looking for any matching button, so it can reach a neighbouring card. Stops at the first button without signed data instead of trying further.
 Source: Sources/HumbleApp/HumbleSession.swift:103-126
 
@@ -48,8 +48,8 @@ Source: Tests/HumbleCoreTests/ParserTests.swift
 See DECISIONS.md D-0003.
 Source: Package.swift, project.yml
 
-## [task] live-d3-d5: Live gates D3 to D5 are not done {status: open, area: downloads, opened: 2026-11-28}
-Observe a native bulk download, then fetch three files with separate failure handling, then the same through Download Selected.
+## [task] live-d3-d5: Live gates D3 to D5 are not done {status: done, closed: 2026-11-28, area: downloads, opened: 2026-11-28}
+Observe a native bulk download, then fetch three files with separate failure handling, then the same through Download Selected. Done differently: Download Selected fetched 18 of 19 EPUBs live, then the 19th (D-0006, D-0007).
 Source: docs/AUTHENTICATED-DOWNLOAD-INVESTIGATION.md
 
 ## [task] gadgets-menus: Decide on Help menus (Gadgets feedback) {status: open, area: app, opened: 2026-11-28}

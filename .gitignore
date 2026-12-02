@@ -11,6 +11,7 @@ xcuserdata/
 
 # StatusQué working files (local only)
 .statusque/
+.ledger/
 
 # Saved Humble pages hold a personal library; keep them out of the repo
 *.html

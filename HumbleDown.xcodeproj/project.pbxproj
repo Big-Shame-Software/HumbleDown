@@ -7,19 +7,27 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0211CB3326BAA321D5D5C163 /* Commands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E1D9DAE90F533FA325E2E3 /* Commands.swift */; };
 		0309A04C1091AAAEF46A1E1A /* ParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EF98FDC768658524A6B907C /* ParserTests.swift */; };
 		073FC2EF580B9D07FE2ECBC4 /* HumbleDownApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50C74070E7AC5060073E9E14 /* HumbleDownApp.swift */; };
 		0F29CD527060A6F936756B64 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4409409E8ED2D609144A0151 /* SettingsView.swift */; };
 		1A9E9CE57D7E0E0D1E34F6FE /* HumbleBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C0AF9F34846A7F85E32E50 /* HumbleBrowserView.swift */; };
+		26EAD36B2C6D5D4B48523FA9 /* FormatRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5838B7C0E754E5F94B27B1 /* FormatRules.swift */; };
 		2761CC029F5C8A1CAC778248 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82240FE1F5C370537305E319 /* ContentView.swift */; };
+		3145A42B79FA432341E12D46 /* DownloadQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58A01FB9D7C9BE7A37E90B77 /* DownloadQueue.swift */; };
 		3644A4E30D2D22B650F67256 /* HumbleCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 37953027586DB9C147D753D5 /* HumbleCore.framework */; };
 		3D39EB5D42BE1E36E7A9A8E1 /* HumbleCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 37953027586DB9C147D753D5 /* HumbleCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		57D561B55B1BA38B6BC1B454 /* HumbleCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 37953027586DB9C147D753D5 /* HumbleCore.framework */; };
+		6775E208B8A973EC7A82DB0A /* DownloadQueueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BE9E77FA6A0A8A9D785BC1C /* DownloadQueueTests.swift */; };
 		72DDF5ED8AD7122CD7257508 /* SelectionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE01A3A3BE1D06464A29BBA /* SelectionEngine.swift */; };
 		9DA89383B4B7C076226AFCFB /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FF989C3ADC03540412E3347 /* Models.swift */; };
 		A3990E75945387693E230432 /* HTMLParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA8F2F93B09E22CE6B3495F /* HTMLParser.swift */; };
+		A43B232CF784F9DC56A7E1FD /* EntitlementParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FBCDF095F57B464FED5A8FC /* EntitlementParserTests.swift */; };
+		BD256F518EF2153E1FFC5262 /* SelectionEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5B847D595C26ACA2FD99679 /* SelectionEngineTests.swift */; };
+		BEB32F34191E7A33EF8093DC /* EntitlementParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B4B9A73D06AE2CDD4BDA26 /* EntitlementParser.swift */; };
 		CC788AB031A971B91DC5EB46 /* HumbleCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 37953027586DB9C147D753D5 /* HumbleCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		E114B8F062C382122072AC2A /* HumbleSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB89E2247C36608A1F2EFC5A /* HumbleSession.swift */; };
+		E17DB39E5842C2D4DC658180 /* Downloader.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCEE001807A3F325012C469D /* Downloader.swift */; };
 		FCD20F99B45BC5FE0A036705 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AF91B57A8C045010089B941 /* AppModel.swift */; };
 /* End PBXBuildFile section */
 
@@ -66,19 +74,27 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		07E1D9DAE90F533FA325E2E3 /* Commands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Commands.swift; sourceTree = "<group>"; };
 		0AF91B57A8C045010089B941 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		18B4B9A73D06AE2CDD4BDA26 /* EntitlementParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntitlementParser.swift; sourceTree = "<group>"; };
 		37953027586DB9C147D753D5 /* HumbleCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = HumbleCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3AE01A3A3BE1D06464A29BBA /* SelectionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionEngine.swift; sourceTree = "<group>"; };
+		3BE9E77FA6A0A8A9D785BC1C /* DownloadQueueTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadQueueTests.swift; sourceTree = "<group>"; };
 		4409409E8ED2D609144A0151 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		50582C75076BCD63D2B241F2 /* HumbleDown.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HumbleDown.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		50C74070E7AC5060073E9E14 /* HumbleDownApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumbleDownApp.swift; sourceTree = "<group>"; };
+		58A01FB9D7C9BE7A37E90B77 /* DownloadQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadQueue.swift; sourceTree = "<group>"; };
 		5E061348853BCB6D28A85538 /* HumbleCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HumbleCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5FF989C3ADC03540412E3347 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		7EF98FDC768658524A6B907C /* ParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParserTests.swift; sourceTree = "<group>"; };
 		82240FE1F5C370537305E319 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8FBCDF095F57B464FED5A8FC /* EntitlementParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntitlementParserTests.swift; sourceTree = "<group>"; };
+		CCEE001807A3F325012C469D /* Downloader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Downloader.swift; sourceTree = "<group>"; };
 		D8C0AF9F34846A7F85E32E50 /* HumbleBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumbleBrowserView.swift; sourceTree = "<group>"; };
 		DB89E2247C36608A1F2EFC5A /* HumbleSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumbleSession.swift; sourceTree = "<group>"; };
+		DE5838B7C0E754E5F94B27B1 /* FormatRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormatRules.swift; sourceTree = "<group>"; };
 		EAA8F2F93B09E22CE6B3495F /* HTMLParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTMLParser.swift; sourceTree = "<group>"; };
+		F5B847D595C26ACA2FD99679 /* SelectionEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionEngineTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -104,7 +120,10 @@
 		15E56F26051F91203D07C53B /* HumbleCoreTests */ = {
 			isa = PBXGroup;
 			children = (
+				3BE9E77FA6A0A8A9D785BC1C /* DownloadQueueTests.swift */,
+				8FBCDF095F57B464FED5A8FC /* EntitlementParserTests.swift */,
 				7EF98FDC768658524A6B907C /* ParserTests.swift */,
+				F5B847D595C26ACA2FD99679 /* SelectionEngineTests.swift */,
 			);
 			path = HumbleCoreTests;
 			sourceTree = "<group>";
@@ -121,6 +140,9 @@
 		731415093A60B069A7CE20A3 /* HumbleCore */ = {
 			isa = PBXGroup;
 			children = (
+				58A01FB9D7C9BE7A37E90B77 /* DownloadQueue.swift */,
+				18B4B9A73D06AE2CDD4BDA26 /* EntitlementParser.swift */,
+				DE5838B7C0E754E5F94B27B1 /* FormatRules.swift */,
 				EAA8F2F93B09E22CE6B3495F /* HTMLParser.swift */,
 				5FF989C3ADC03540412E3347 /* Models.swift */,
 				3AE01A3A3BE1D06464A29BBA /* SelectionEngine.swift */,
@@ -140,7 +162,9 @@
 			isa = PBXGroup;
 			children = (
 				0AF91B57A8C045010089B941 /* AppModel.swift */,
+				07E1D9DAE90F533FA325E2E3 /* Commands.swift */,
 				82240FE1F5C370537305E319 /* ContentView.swift */,
+				CCEE001807A3F325012C469D /* Downloader.swift */,
 				D8C0AF9F34846A7F85E32E50 /* HumbleBrowserView.swift */,
 				50C74070E7AC5060073E9E14 /* HumbleDownApp.swift */,
 				DB89E2247C36608A1F2EFC5A /* HumbleSession.swift */,
@@ -278,6 +302,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3145A42B79FA432341E12D46 /* DownloadQueue.swift in Sources */,
+				BEB32F34191E7A33EF8093DC /* EntitlementParser.swift in Sources */,
+				26EAD36B2C6D5D4B48523FA9 /* FormatRules.swift in Sources */,
 				A3990E75945387693E230432 /* HTMLParser.swift in Sources */,
 				9DA89383B4B7C076226AFCFB /* Models.swift in Sources */,
 				72DDF5ED8AD7122CD7257508 /* SelectionEngine.swift in Sources */,
@@ -289,7 +316,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				FCD20F99B45BC5FE0A036705 /* AppModel.swift in Sources */,
+				0211CB3326BAA321D5D5C163 /* Commands.swift in Sources */,
 				2761CC029F5C8A1CAC778248 /* ContentView.swift in Sources */,
+				E17DB39E5842C2D4DC658180 /* Downloader.swift in Sources */,
 				1A9E9CE57D7E0E0D1E34F6FE /* HumbleBrowserView.swift in Sources */,
 				073FC2EF580B9D07FE2ECBC4 /* HumbleDownApp.swift in Sources */,
 				E114B8F062C382122072AC2A /* HumbleSession.swift in Sources */,
@@ -301,7 +330,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6775E208B8A973EC7A82DB0A /* DownloadQueueTests.swift in Sources */,
+				A43B232CF784F9DC56A7E1FD /* EntitlementParserTests.swift in Sources */,
 				0309A04C1091AAAEF46A1E1A /* ParserTests.swift in Sources */,
+				BD256F518EF2153E1FFC5262 /* SelectionEngineTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
