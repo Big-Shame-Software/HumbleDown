@@ -132,6 +132,7 @@ Owner asked to push, 2026-12-02; gh user is big-shame-bot.
 Public action: ask first.
 Source: bss-release SKILL.md §B.10
 
-## [task] rel-org: Org profile updated if the app list changed {status: open, area: Release, tags: release, opened: 2026-11-28}
+## [task] rel-org: Org profile updated if the app list changed {status: done, area: Release, tags: release, opened: 2026-11-28, closed: 2026-12-02}
+HumbleDown added to the org profile (Big-Shame-Software/.github, commit 13ce0c0), gated and pushed 2026-12-02.
 BigShame/org-profile, gated too.
 Source: bss-release SKILL.md §B.11
