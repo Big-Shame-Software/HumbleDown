@@ -28,6 +28,8 @@ Nothing has been published yet. The first public version will be 0.1.0 (build 1)
 - Select All and Select None above the product list.
 - Items that give a key instead of files are listed under Keys and No Files. HumbleDown never reveals or redeems a key; Open on Humble to Redeem shows the bundle's page.
 
+- An app icon, an About window and empty-state art (Big Shame Software, Library and Utilities).
+
 ### Known issues
 
 - The queue is not saved when you quit.

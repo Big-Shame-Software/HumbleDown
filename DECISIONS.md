@@ -157,3 +157,15 @@ Made by: lead (Claude Opus 5.5); model fields and tests by implementation-engine
 **Alternatives:** Reveal and export keys (irreversible, and against the owner's interest by default); ignore key-only items (they silently vanish from the list).
 **Consequences:** Keys must be redeemed on Humble's page by hand. Whether Humble's key cards expose their entitlement on a button or link is not yet confirmed live; Debug ▸ Inspect Order Data now reports entitlement kinds (type, redeemable, has files) to check.
 **Verified:** Build, 73 tests and an independent review, 2026-12-01. Works in use: a key-only bundle tier showed as "Key on Humble" with Open on Humble to Redeem, and nothing was revealed (owner, 2026-12-01).
+
+## D-0014 — Brand: Utilities, File Management shelf; bundle-box marquee icon
+Date: 2026-12-01
+Status: Implemented
+Approval: User-approved (works, 2026-12-01)
+Made by: lead (Claude Opus 5.5)
+
+**Decision:** HumbleDown is filed on the shelf "Utilities, File Management" in the Library and Utilities family (owner confirmed 2026-12-01). The icon is a cardboard bundle box with a cobalt download arrow, inside a yellow marquee frame with lights, on a cobalt field; dark appearance on Plum Ink; tinted by the system. It is drawn by `Scripts/make-icon.swift` into an Icon Composer document (`Packaging/HumbleDown.icon`) compiled by actool. The same script draws the empty-state box and the README icon. The About window replaces the standard panel: icon with starburst, one-line description, "Filed under", the publisher mark and the N©! line, on the Library and Utilities surface.
+**Why:** Brand guide §7 and §9; matches Ledger and Tess, the other marquee-frame apps in this family.
+**Alternatives:** A marquee sign alone (says less about the app); AI concept art (concept only under the guide).
+**Consequences:** At 16 pt the icon is a silhouette (box and arrow), as §7 asks.
+**Verified:** Rendered at 512, 32 and 16 px and inspected; Debug build shows the icon in the bundle (2026-12-01). Works in use: the owner saw the icon and About window on screen, 2026-12-01 (a stale macOS icon cache needed `lsregister -f` once).

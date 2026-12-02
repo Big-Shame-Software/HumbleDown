@@ -11,6 +11,10 @@ struct HumbleDownApp: App {
         .defaultSize(width: 1200, height: 780)
         .commands { AppCommands(model: model) }
         Settings { SettingsView(model: model) }
+        Window("About HumbleDown", id: "about") { AboutView() }
+            .windowResizability(.contentSize)
+            .windowStyle(.hiddenTitleBar)
+            .restorationBehavior(.disabled)
 #if DEBUG
         Window("Diagnostics", id: "diagnostics") { DiagnosticsView(session: model.humbleSession) }
             .defaultSize(width: 900, height: 420)

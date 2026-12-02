@@ -323,7 +323,7 @@ private struct QueueView: View {
             .padding(.horizontal, 14).padding(.vertical, 10)
             Divider()
             if downloader.items.isEmpty {
-                ContentUnavailableView("Nothing Queued", systemImage: "arrow.down.circle", description: Text("Tick products in a bundle and click Download."))
+                BrandEmptyState(title: "Nothing Queued", message: "Select products in a bundle and click Download.")
             } else {
                 List(selection: $highlighted) {
                     ForEach(bundles, id: \.id) { bundle in

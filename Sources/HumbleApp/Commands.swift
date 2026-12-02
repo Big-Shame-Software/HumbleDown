@@ -8,6 +8,9 @@ struct AppCommands: Commands {
     @Environment(\.openWindow) private var openWindow
 
     var body: some Commands {
+        CommandGroup(replacing: .appInfo) {
+            Button("About HumbleDown") { openWindow(id: "about") }
+        }
         CommandGroup(replacing: .newItem) {
             Button("Choose Bundle") { model.chooseBundle() }
                 .keyboardShortcut("o")
