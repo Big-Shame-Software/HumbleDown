@@ -106,6 +106,8 @@ HumbleDown uses [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html)
 
 Please open an issue on this repository: **Help ▸ Report an Issue…** opens a new issue with HumbleDown's version and your macOS version filled in, and nothing is sent until you submit it on GitHub. The most useful report says what kind of bundle it was, and what the progress line under the progress bar and the issues list (the **Failed** or **Note** button beside it) said. Please leave out account details and download links. We don't take pull requests: the repository accepts commits only from its own bot, with UTC time stamps, and an outside commit would break that and would need a public-domain dedication. An issue is the way in.
 
+Giving money is optional and unlocks nothing. If you'd like to anyway, the Bitcoin address is under **Support** on the [Big Shame Software profile](https://github.com/Big-Shame-Software).
+
 ## Credits and thanks
 
 - No third-party code and no package dependencies. HumbleDown uses Apple's SwiftUI, AppKit and WebKit, and runs the system's `/usr/bin/unzip` to test archives.
