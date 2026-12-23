@@ -31,6 +31,10 @@ HumbleDown is not made by, endorsed by or affiliated with Humble Bundle. It depe
 - [Limitations](limitations.md): what HumbleDown doesn't do, or hasn't been tested on.
 - [Build](build.md): requirements, commands and tests.
 
+## Support
+
+HumbleDown is free. If you'd like to give money anyway, the Bitcoin address is under **Support** on the [Big Shame Software profile](https://github.com/Big-Shame-Software). It's optional and unlocks nothing.
+
 ## Documentation version
 
 Documentation version 0.1.0, checked against the v0.1.0 release on macOS 27.
